@@ -1,0 +1,104 @@
+# 검색 키워드 모음
+
+## 입출력 printf scanf
+키워드: printf, scanf, %d, %f, %lf, %c, %s, \n, 출력, 입력, 정수 출력, 실수 입력, 줄바꿈
+
+## 정수 출력
+키워드: %d, int 출력, printf 정수, 정수형 출력
+
+## 실수 출력
+키워드: %f, %.2f, %.6f, double 출력, 실수 출력, 소수점 출력
+
+## 실수 입력
+키워드: %lf, scanf double, double 입력, 실수 입력
+
+## 줄바꿈
+키워드: \n, newline, 줄바꿈, 다음 줄
+
+## 조건문
+키워드: if, else if, else, 조건문, 비교, 분기
+
+## switch-case
+키워드: switch, case, default, break, switch-case, 메뉴 선택
+
+## 반복문 for
+키워드: for, i++, 반복문, 횟수 반복, for문
+
+## 반복문 while
+키워드: while, 조건 반복, while문
+
+## 함수 기본
+키워드: function, 함수, return, void, 매개변수, 함수 선언, 함수 정의
+
+## 수학 함수 math.h
+키워드: math.h, sqrt, pow, fabs, atan, sin, cos, 수학 함수, 제곱근, 거듭제곱, 절댓값
+
+## 제곱근
+키워드: sqrt, 루트, 제곱근
+
+## 제곱
+키워드: pow, x*x, 제곱, 거듭제곱
+
+## 절댓값
+키워드: fabs, abs, 절댓값, 오차 절댓값
+
+## atan 이용 pi
+키워드: atan, atan(1), pi, 원주율, atan pi, pi 계산, 4*atan(1)
+
+## 원호 길이 이용 pi
+키워드: arc length, 원호 길이, 1사분면, x^2+y^2=1, 단위원, pi/2, 선분 길이 합
+
+## 몬테카를로
+키워드: monte carlo, 몬테카를로, rand, srand, time, 원주율 근사, 확률 기법
+
+## 난수 기본
+키워드: rand, srand, time, RAND_MAX, 난수, 랜덤 숫자, 시드
+
+## 난수 범위
+키워드: rand 범위, rand() % 100 + 1, 1~100 난수, 범위 난수
+
+## 0~1 실수 난수
+키워드: (double)rand()/RAND_MAX, 0~1 난수, 실수 난수, 몬테카를로 난수
+
+## 원 안 판정
+키워드: x*x+y*y<=1, 원 내부 판정, 반지름 1, 단위원 내부
+
+## 절대오차
+키워드: absolute error, 절대오차, fabs(real-approx), 실제값 차이
+
+## 상대오차
+키워드: relative error, 상대오차, error/real, 오차 비율
+
+## 정밀도 비교
+키워드: precision, 정밀도, 비교, pi 비교, 오차 비교
+
+## gcc 컴파일
+키워드: gcc, 실행, 컴파일, -lm, math.h 컴파일
+
+## math.h 링크
+키워드: -lm, sqrt 링크 오류, math.h 오류
+
+## 정수 나눗셈 주의
+키워드: int division, 정수 나눗셈, 4/3, 4.0/3.0, 형변환
+
+## 형변환
+키워드: cast, (double), 형변환, 자료형 변환
+
+## 주석 예시
+키워드: 주석, 설명, 코드 설명, 원리 설명
+# 빠른 검색 인덱스
+
+- %d : 정수 출력
+- %lf : double 입력
+- \n : 줄바꿈
+- atan : pi 계산
+- sqrt : 제곱근
+- fabs : 절댓값, 절대오차
+- rand : 난수
+- srand : 난수 시드
+- RAND_MAX : 0~1 실수 난수 변환
+- monte carlo : 몬테카를로
+- x*x+y*y<=1 : 원 안 판정
+- absolute error : 절대오차
+- relative error : 상대오차
+- -lm : math.h 컴파일
